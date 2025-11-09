@@ -1,0 +1,381 @@
+{
+  "categories": [
+    {
+      "id": "housekeeping",
+      "name": "Housekeeping",
+      "description": "Essential supplies for housekeeping operations",
+      "subcategories": [
+        {
+          "id": "cleaning-supplies",
+          "name": "Cleaning Supplies",
+          "description": "Professional cleaning products and equipment",
+          "groups": [
+            {
+              "name": "Cleaning Tools",
+              "items": ["Buckets", "Dusting Tool & Window Wiper", "Bucket Mop", "Stepstool"]
+            },
+            {
+              "name": "Cleaning Cloths",
+              "items": ["Dust & Glass Cloth"]
+            },
+            {
+              "name": "Chemicals & Safety",
+              "items": ["Cleaning Chemicals", "Floor Safety Signs", "Heavyduty Gloves"]
+            },
+            {
+              "name": "Waste Management",
+              "items": ["Heavy duty Waste bins"]
+            }
+          ]
+        },
+        {
+          "id": "linen-textiles",
+          "name": "Linen & Textiles",
+          "description": "Bed linens, towels, and textiles",
+          "groups": []
+        },
+        {
+          "id": "bathroom-supplies",
+          "name": "Bathroom Supplies",
+          "description": "Amenities and maintenance items",
+          "groups": [
+            {
+              "name": "Bins and Accessories",
+              "items": ["Bath set", "Towel Racks", "Side Cabinets"]
+            },
+            {
+              "name": "Dispensers",
+              "items": ["Soaps & Tissue Dispensers", "Dispenser"]
+            },
+            {
+              "name": "Mats and Curtains",
+              "items": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kitchen-fb",
+      "name": "Kitchen & F&B",
+      "description": "Complete kitchen and food service solutions",
+      "subcategories": [
+        {
+          "id": "kitchen-equipment",
+          "name": "Kitchen Equipment & Accessories",
+          "description": "Professional kitchen tools and equipment",
+          "groups": [
+            {
+              "name": "Large Appliances",
+              "items": ["Slicers", "Mixers", "Blenders", "Grillers", "Gas Burner", "Deep Fryers", "Hand Blenders", "Toaster", "Juice Extractors", "Food Processors", "Meat Mincer"]
+            },
+            {
+              "name": "Hand Tools and Utensils",
+              "items": ["Spatulas & Turners", "Salad Spinner", "Crab Crackers & Lobster Fork", "Graters, Peelers & Slicers", "Measuring Tools", "Strainers, Funnels & Colanders", "Can Openers"]
+            },
+            {
+              "name": "Decorating and Specialty",
+              "items": ["Decorating Tools", "Salt & Pepper Mill"]
+            },
+            {
+              "name": "Storage and Containers",
+              "items": ["GN Containers", "Ingredient Bins", "Food Containers", "Date Labels"]
+            },
+            {
+              "name": "Safety Gear",
+              "items": ["Oven Gloves"]
+            }
+          ]
+        },
+        {
+          "id": "electronics-appliances",
+          "name": "Electronic & Appliances",
+          "description": "Kitchen electronics and appliances",
+          "groups": [
+            {
+              "name": "Kitchen Appliances",
+              "items": ["Microwave ovens", "Air Fryer", "Refrigerator"]
+            },
+            {
+              "name": "Climate Control",
+              "items": ["Air Conditioner", "Coolers", "Fans"]
+            },
+            {
+              "name": "Laundry and Ironing",
+              "items": ["Washing Machine", "Electric Iron", "Garment Steamer"]
+            },
+            {
+              "name": "Entertainment",
+              "items": ["Projectors", "Headphones", "Playstations", "Speakers", "Home Theater", "Television"]
+            },
+            {
+              "name": "Cleaning Devices",
+              "items": ["Vacuum Cleaner"]
+            },
+            {
+              "name": "Other Electronics",
+              "items": ["Camera", "Mobile", "Stage Lighting"]
+            }
+          ]
+        },
+        {
+          "id": "uniforms-accessories",
+          "name": "Uniform & Accessories",
+          "description": "Kitchen staff uniforms and accessories",
+          "groups": [
+            {
+              "name": "Kitchen Uniforms",
+              "items": ["Kitchen Uniforms", "Aprons"]
+            },
+            {
+              "name": "Service Attire",
+              "items": ["Trousers", "Food Service Profession"]
+            }
+          ]
+        },
+        {
+          "id": "disposable-packaging",
+          "name": "Disposable Packaging",
+          "description": "Takeaway and disposable packaging",
+          "groups": [
+            {
+              "name": "Paper and Tissue Products",
+              "items": ["Paper Products", "Sandwich Paper", "Super-Touch Napkins", "White Paper Products", "Bio Napkins", "Pocket Napkins", "Premium Napkins", "Towel Napkin", "Dunilin", "Tissue Napkins", "Beverage Napkins", "Kleenex Products", "Cake & Pizza Box", "Duni Sealable", "Sacchetto Dunisoft"]
+            },
+            {
+              "name": "Eco-Friendly Products",
+              "items": ["Bagasse Products", "Bio Degradable Zipper Bags", "Bio-Compostable Containers", "Areca Plates", "Bio Degradable Tidy Bags", "Biodegradable Nitrile Gloves", "Paper Straws"]
+            },
+            {
+              "name": "Wooden and Bamboo Items",
+              "items": ["Wooden Cutleries", "Bamboo Cutleries", "Wooden & Bamboo Products", "Bamboo Skewers"]
+            },
+            {
+              "name": "Containers and Foils",
+              "items": ["Aluminum containers", "Aluminium Foils", "Microwave containers", "Cling Film & Aluminium Foil", "Baking Products"]
+            },
+            {
+              "name": "Protective Wear",
+              "items": ["Latex, Vinyl & Nitrile Gloves", "Face Mask", "Hairnets & Mob Caps", "Sleeves & Shoe Covers"]
+            },
+            {
+              "name": "Hygiene and Kits",
+              "items": ["Personal Care Kit", "Fine Products", "Hygiene Products"]
+            }
+          ]
+        },
+        {
+          "id": "bar-products",
+          "name": "Bar Products",
+          "description": "Bar equipment and beverage supplies",
+          "groups": [
+            {
+              "name": "Bar Tools",
+              "items": ["Pourer", "Strainers", "Stirrers", "Spoons", "Ice Tools", "Tongs", "Picks"]
+            },
+            {
+              "name": "Serving and Presentation",
+              "items": ["Tikki Mugs", "Wine Buckets", "Beverage & Cereal Dispenser", "Service Trays / Barrels", "Serving Trays", "Tray Stands", "Bill Presenter"]
+            },
+            {
+              "name": "Storage and Accessories",
+              "items": ["Vacu Vin", "Bar Organizer", "Mats", "Ice Molds", "Acrylics / Polycarbonates"]
+            },
+            {
+              "name": "Apparel and Mobility",
+              "items": ["Bar Aprons", "Service Trolly"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "front-office",
+      "name": "Front Office / Admin",
+      "description": "Office supplies and administrative equipment",
+      "subcategories": [
+        {
+          "id": "stationeries",
+          "name": "Stationeries",
+          "description": "Office stationery and admin supplies",
+          "groups": [
+            {
+              "name": "Writing and Notes",
+              "items": ["Writing pads", "Pen & Pencils", "Markers & Highlighters", "Diary Notes", "Calendars & Planners"]
+            },
+            {
+              "name": "Organization and Binding",
+              "items": ["Dividers", "Binding materials", "Glues", "Punches", "Stamps", "Lamination Machine"]
+            },
+            {
+              "name": "Office Tools",
+              "items": ["Calculators"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "footwear-apparel",
+      "name": "Footwear & Apparel",
+      "description": "Professional uniforms and safety footwear",
+      "subcategories": [
+        {
+          "id": "apparels-footwear",
+          "name": "Apparels and Footwear",
+          "description": "Professional clothing and safety shoes",
+          "groups": [
+            {
+              "name": "Footwear",
+              "items": ["Trainers", "Chef Shoes", "Formal Shoes", "Safety Footwear", "Casual Shoes"]
+            },
+            {
+              "name": "Clothing",
+              "items": ["Jackets", "Swimwear", "Pants & Leggings", "Track Suits"]
+            }
+          ]
+        },
+        {
+          "id": "uniforms-accessories",
+          "name": "Uniform & Accessories",
+          "description": "Complete uniform solutions and accessories",
+          "groups": [
+            {
+              "name": "Kitchen and Service",
+              "items": ["Kitchen Uniforms", "Aprons", "Trousers", "Food Service Profession"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spa-wellness",
+      "name": "Spa & Wellness",
+      "description": "Wellness and spa equipment and supplies",
+      "subcategories": [
+        {
+          "id": "wellness-equipment",
+          "name": "Wellness Equipment",
+          "description": "Spa and wellness facility equipment",
+          "groups": []
+        },
+        {
+          "id": "spa-supplies",
+          "name": "Spa Supplies",
+          "description": "Professional spa products and supplies",
+          "groups": [
+            {
+              "name": "Hair and Skin Care",
+              "items": ["Hair Care", "Skin care", "Essential Oils", "Facial Roller"]
+            },
+            {
+              "name": "Bath and Body",
+              "items": ["Towels", "Bath & Body"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hotel-amenities",
+      "name": "Hotel Amenities",
+      "description": "Guest amenities and hotel supplies",
+      "subcategories": [
+        {
+          "id": "hotel-amenities",
+          "name": "Hotel Amenities",
+          "description": "Guest room amenities and supplies",
+          "groups": [
+            {
+              "name": "Bath and Hygiene",
+              "items": ["Amenities Kits", "Personal Hygiene", "Bath Extras", "Dental Kit", "Vanity Kits", "Laundry Bags"]
+            },
+            {
+              "name": "Grooming",
+              "items": ["Shoe Care", "Shaving Wall Mounted Mirror", "Shaving Kits"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cleaning-stewarding",
+      "name": "Cleaning & Stewarding",
+      "description": "Professional cleaning and stewarding solutions",
+      "subcategories": [
+        {
+          "id": "cleaning",
+          "name": "Cleaning",
+          "description": "Professional cleaning supplies and equipment",
+          "groups": [
+            {
+              "name": "Cleaning Tools",
+              "items": ["Buckets", "Dusting Tool & Window Wiper", "Bucket Mop", "Stepstool"]
+            },
+            {
+              "name": "Cleaning Cloths",
+              "items": ["Dust & Glass Cloth"]
+            },
+            {
+              "name": "Chemicals & Safety",
+              "items": ["Cleaning Chemicals", "Floor Safety Signs", "Heavyduty Gloves"]
+            }
+          ]
+        },
+        {
+          "id": "stewarding",
+          "name": "Stewarding",
+          "description": "Kitchen stewarding and dishwashing supplies",
+          "groups": [
+            {
+              "name": "Waste Management",
+              "items": ["Heavy duty Waste bins"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lighting-interiors",
+      "name": "Lighting & Interiors",
+      "description": "Lighting solutions and interior design elements",
+      "subcategories": [
+        {
+          "id": "lighting-interiors",
+          "name": "Lighting and Interiors",
+          "description": "Professional lighting and interior design",
+          "groups": [
+            {
+              "name": "Indoor Lighting",
+              "items": ["Indoor Lightings", "Cabinet Lightings", "Light Vanity", "Chandeliers", "Accent Lights", "Cordless Table Lights", "Wall Scones"]
+            },
+            {
+              "name": "Outdoor and Specialty",
+              "items": ["Outdoor Lightings", "Commercial Lightings", "Lanterns", "Rechargeable lights", "Fairy Lights"]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "mainCards": [
+    {
+      "id": "footwear",
+      "name": "Footwear",
+      "description": "Professional footwear for all industries",
+      "image": "https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=600"
+    },
+    {
+      "id": "appliances",
+      "name": "Appliances",
+      "description": "Kitchen and electronic appliances",
+      "image": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?q=80&w=600"
+    },
+    {
+      "id": "amenities",
+      "name": "Amenities",
+      "description": "Hotel and hospitality amenities",
+      "image": "https://images.unsplash.com/photo-1551776235-dde6d4829808?q=80&w=600"
+    }
+  ]
+}

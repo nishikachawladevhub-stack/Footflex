@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact — FootFlex</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <header class="site-header" role="banner">
+      <div class="container header-inner">
+        <a href="./index.html" class="logo" aria-label="FootFlex home">
+          <img src="./Logo.png" alt="FootFlex logo" style="height:32px; width:auto;" />
+          <span class="logo-text">FootFlex</span>
+        </a>
+        <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+        <nav id="primary-nav" class="site-nav" role="navigation">
+          <ul>
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./products.html">Products</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <h1>Contact</h1>
+            <p>We respond to enquiries within one business day.</p>
+          </div>
+
+          <div class="about-grid">
+            <div>
+              <h3>Footflex General Trading LLC</h3>
+              <p>
+                P.O. Box: 299423<br/>
+                Dubai (U.A.E)
+              </p>
+              <p>
+                T: <a href="tel:+97142275303">+971 4 227 5303</a><br/>
+                M: <a href="tel:+971555288940">+971 55 528 8940</a><br/>
+                E: <a href="mailto:inquiry@footflexme.com">inquiry@footflexme.com</a>
+              </p>
+            </div>
+            <form class="card" style="padding:16px;" onsubmit="event.preventDefault(); alert('Thanks, we\'ll be in touch!'); this.reset();">
+              <div class="card-body">
+                <div style="display:grid; gap:10px; grid-template-columns:1fr 1fr;">
+                  <div>
+                    <label for="name" style="display:block; font-weight:600; margin-bottom:6px;">Name</label>
+                    <input id="name" name="name" type="text" required style="width:100%; padding:10px; border:1px solid var(--border); border-radius:10px;" />
+                  </div>
+                  <div>
+                    <label for="email" style="display:block; font-weight:600; margin-bottom:6px;">Email</label>
+                    <input id="email" name="email" type="email" required style="width:100%; padding:10px; border:1px solid var(--border); border-radius:10px;" />
+                  </div>
+                  <div style="grid-column: 1 / -1;">
+                    <label for="company" style="display:block; font-weight:600; margin-bottom:6px;">Company</label>
+                    <input id="company" name="company" type="text" style="width:100%; padding:10px; border:1px solid var(--border); border-radius:10px;" />
+                  </div>
+                  <div style="grid-column: 1 / -1;">
+                    <label for="message" style="display:block; font-weight:600; margin-bottom:6px;">Message</label>
+                    <textarea id="message" name="message" rows="5" required style="width:100%; padding:10px; border:1px solid var(--border); border-radius:10px;"></textarea>
+                  </div>
+                </div>
+                <div style="margin-top:12px;">
+                  <button class="btn btn-accent" type="submit">Send enquiry</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> FootFlex. All rights reserved.</p>
+        <a href="/admin" class="sr-only">Staff Login</a>
+      </div>
+    </footer>
+
+    <script src="./js/main.js"></script>
+  </body>
+  </html>
+
+
